@@ -1,0 +1,11 @@
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Models\bin\Debug\net8.0\SIM.Models.deps.json
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Models\bin\Debug\net8.0\SIM.Models.dll
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Models\bin\Debug\net8.0\SIM.Models.pdb
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Models\obj\Debug\net8.0\SIM.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Models\obj\Debug\net8.0\SIM.Models.AssemblyInfoInputs.cache
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Models\obj\Debug\net8.0\SIM.Models.AssemblyInfo.cs
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Models\obj\Debug\net8.0\SIM.Models.csproj.CoreCompileInputs.cache
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Models\obj\Debug\net8.0\SIM.Models.dll
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Models\obj\Debug\net8.0\refint\SIM.Models.dll
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Models\obj\Debug\net8.0\SIM.Models.pdb
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Models\obj\Debug\net8.0\ref\SIM.Models.dll

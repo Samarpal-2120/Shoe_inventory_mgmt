@@ -1,0 +1,6 @@
+@Shoes_Inventory_Management_HostAddress = http://localhost:5267
+
+GET {{Shoes_Inventory_Management_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

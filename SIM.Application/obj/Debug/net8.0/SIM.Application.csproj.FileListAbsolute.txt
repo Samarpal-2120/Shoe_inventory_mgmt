@@ -1,0 +1,17 @@
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Application\bin\Debug\net8.0\SIM.Application.deps.json
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Application\bin\Debug\net8.0\SIM.Application.dll
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Application\bin\Debug\net8.0\SIM.Application.pdb
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Application\bin\Debug\net8.0\SIM.Infrastructure.dll
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Application\bin\Debug\net8.0\SIM.Models.dll
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Application\bin\Debug\net8.0\SIM.Infrastructure.pdb
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Application\bin\Debug\net8.0\SIM.Models.pdb
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Application\obj\Debug\net8.0\SIM.Application.csproj.AssemblyReference.cache
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Application\obj\Debug\net8.0\SIM.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Application\obj\Debug\net8.0\SIM.Application.AssemblyInfoInputs.cache
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Application\obj\Debug\net8.0\SIM.Application.AssemblyInfo.cs
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Application\obj\Debug\net8.0\SIM.Application.csproj.CoreCompileInputs.cache
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Application\obj\Debug\net8.0\SIM.Appl.CDA36B11.Up2Date
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Application\obj\Debug\net8.0\SIM.Application.dll
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Application\obj\Debug\net8.0\refint\SIM.Application.dll
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Application\obj\Debug\net8.0\SIM.Application.pdb
+D:\Clerk\mvc\Shoes_Inventory_Management\SIM.Application\obj\Debug\net8.0\ref\SIM.Application.dll
